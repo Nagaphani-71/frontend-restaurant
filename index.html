@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SpiceBite Restaurant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>SpiceBite Restaurant</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#booking">Book a Table</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to SpiceBite!</h2>
+    <p>Authentic flavors. Cozy vibes. Reserve your table now!</p>
+  </section>
+   <!-- ...header and hero as before... -->
+
+<section id="menu">
+  <h2>Our Menu</h2>
+
+  <h3>Starters</h3>
+  <img src="starters.jpg" alt="Starters" class="menu-image" />
+  <div class="menu-items">
+    <div class="item"><h4>Veg Spring Rolls</h4><p>Crispy rolls stuffed with vegetables.</p></div>
+    <div class="item"><h4>Chicken Tikka</h4><p>Grilled chicken in Indian spices.</p></div>
+    <div class="item"><h4>Paneer Pakora</h4><p>Cottage cheese fried in chickpea batter.</p></div>
+  </div>
+
+  <h3>Meals</h3>
+  <img src="meals.jpg" alt="Meals" class="menu-image" />
+  <div class="menu-items">
+    <div class="item"><h4>Butter Chicken</h4><p>Served with naan or rice.</p></div>
+    <div class="item"><h4>Vegetable Biryani</h4><p>Spiced rice with vegetables.</p></div>
+    <div class="item"><h4>Thali Platter</h4><p>A full Indian meal experience.</p></div>
+  </div>
+
+  <h3>Snacks</h3>
+  <img src="snacks.jpg" alt="Snacks" class="menu-image" />
+  <div class="menu-items">
+    <div class="item"><h4>Samosa</h4><p>Spicy potato-filled pastries.</p></div>
+    <div class="item"><h4>Papdi Chaat</h4><p>Crispy wafers, yogurt, and chutney.</p></div>
+    <div class="item"><h4>Aloo Tikki</h4><p>Spiced potato patties.</p></div>
+  </div>
+
+  <h3>Drinks</h3>
+  <img src="drinks.jpg" alt="Drinks" class="menu-image" />
+  <div class="menu-items">
+    <div class="item"><h4>Mango Lassi</h4><p>Sweet mango yogurt drink.</p></div>
+    <div class="item"><h4>Masala Chai</h4><p>Spiced Indian tea.</p></div>
+    <div class="item"><h4>Lemon Soda</h4><p>Refreshing fizzy lemon drink.</p></div>
+  </div>
+
+  <h3>Ice Creams</h3>
+  <img src="icecreams.jpg" alt="Ice Creams" class="menu-image" />
+  <div class="menu-items">
+    <div class="item"><h4>Vanilla Delight</h4><p>Classic vanilla scoop.</p></div>
+    <div class="item"><h4>Chocolate Fudge</h4><p>Rich chocolate with fudge sauce.</p></div>
+    <div class="item"><h4>Mango Kulfi</h4><p>Traditional Indian frozen dessert.</p></div>
+  </div>
+</section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <h2>Book a Table</h2>
+    <form id="booking-form">
+      <input type="text" id="guest-name" placeholder="Your Name" required />
+      <input type="number" id="guests" placeholder="Number of Guests" min="1" required />
+      <input type="date" id="date" required />
+      <input type="time" id="time" required />
+      <button type="submit">Reserve</button>
+    </form>
+    <p id="booking-message"></p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="form-message"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SpiceBite Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
